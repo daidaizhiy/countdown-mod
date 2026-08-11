@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "countdown",
+  "version": "${version}",
+  "name": "Countdown Mod",
+  "description": "A countdown mod for Minecraft 1.20.1 Fabric with HUD display and commands",
+  "authors": ["Moonshot"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/countdown/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.moonshot.countdown.CountdownMod"
+    ],
+    "client": [
+      "com.moonshot.countdown.client.CountdownClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
